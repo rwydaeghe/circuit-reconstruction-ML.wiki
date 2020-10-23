@@ -14,7 +14,7 @@ The second model tries to find the correct component type and node numbers given
 
 After the models have been trained we can use these together to construct the circuit given only the output graph.
 
-As seen in the input wiki page we use Netlist files to define our network. For the intermediate interpretation of our circuit (without values for the components) we can use the same Netlist file approach but with the value left out.
+As seen in the input wiki page we use Netlist files to define our network. For the intermediate representation of our circuit (without values for the components) we can use the same Netlist file approach but with the value left out.
 
 ## disadvantages
 
