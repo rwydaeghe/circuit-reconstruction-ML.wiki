@@ -24,7 +24,8 @@ As seen in the input wiki page we use Netlist files to define our network. For t
 
 # idea 2
 
-it may be possible to transform the regression problem of assigning the values to the components to a classification problem. to do this we define a set of intervals and try to assign an interval to each of the components. This makes it so the problem becomes entirely a classification problem
+it may be possible to transform the regression problem of assigning the values to the components to a classification problem. to do this we define a set of intervals and try to assign an interval to each of the components. This makes it so the problem becomes a [multi-label classification problem](https://machinelearningmastery.com/multi-label-classification-with-deep-learning/) as we need to assign multiple non-exclusive labels to each component.
+)
 
 ## disadvantages
-assigning intervals instead of specific values offcourse makes the output less precise. This could be solved by maybe trying to search for the best value for each component in the interval by doing a simple binary search. This can however take a lot of extra time.
+assigning intervals instead of specific values of course makes the output less precise. This could be solved by maybe trying to search for the best value for each component in the interval after the model produces the output by doing a  binary search on each component. This can however take a lot of extra time.
