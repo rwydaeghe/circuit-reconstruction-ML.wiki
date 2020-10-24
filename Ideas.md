@@ -21,3 +21,10 @@ As seen in the input wiki page we use Netlist files to define our network. For t
 - It is unclear to me as of now if the fact that we also have to predict the number of nodes in the network in addition to the circuits and circuit type will prove a difficult challenge. I can see that we may have to alter the error function to account for this or maybe even use a third network.
 
 - Training 2 models comes with the obvious disadvantage that it will take more than 2 times the time that when we would train only a single model. If a solution can be found that only utilizes a single model then that will probably be preferred  over this approach for that reason.
+
+# idea 2
+
+it may be possible to transform the regression problem of assigning the values to the components to a classification problem. to do this we define a set of intervals and try to assign an interval to each of the components. This makes it so the problem becomes entirely a classification problem
+
+## disadvantages
+assigning intervals instead of specific values offcourse makes the output less precise. This could be solved by maybe trying to search for the best value for each component in the interval by doing a simple binary search. This can however take a lot of extra time.
